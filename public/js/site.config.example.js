@@ -73,7 +73,7 @@ export const SITE_CONFIG = {
       paragraphsHtml: [
         'The slavery exception in the 13th Amendment is one of those facts that, once you really sit with it, you can’t un-know. It is right there in the text of the Constitution — the document that is supposed to be the foundation of American freedom. Thirteen words that say: in certain circumstances, slavery is fine.',
         'The logic of removing it is airtight. If we believe America stands for freedom, and we believe slavery is not freedom, then slavery has no place in America — not as punishment, not as exception, not in any form. The argument writes itself. What has been missing is a clear, public count of how many people agree.',
-        ‘That’s what <a href="https://github.com/pburney/FTS">this open-source project</a> is. Not a petition that disappears into a database. Not a hashtag. A number, growing, tied to the actual threshold that the Constitution requires — 75%, 38 of 50 states — so that the political math is undeniable.’,
+        'That’s what <a href="https://github.com/pburney/FTS">this open-source project</a> is. Not a petition that disappears into a database. Not a hashtag. A number, growing, tied to the actual threshold that the Constitution requires — 75%, 38 of 50 states — so that the political math is undeniable.',
         'If you’re wondering whether this is really still a live issue, or want the history and the data behind it, read <a href="#/why">Why This Matters</a>.',
       ],
     },

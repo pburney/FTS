@@ -35,3 +35,7 @@ async function route() {
 
 window.addEventListener('hashchange', route);
 route();
+
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('/sw.js');
+}
