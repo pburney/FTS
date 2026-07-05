@@ -1,0 +1,19 @@
+{
+  "name": "fts",
+  "version": "1.0.0",
+  "description": "F This S — civic consensus tracker",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^8.5.2",
+    "helmet": "^8.2.0",
+    "morgan": "^1.11.0",
+    "uuid": "^9.0.1"
+  }
+}
